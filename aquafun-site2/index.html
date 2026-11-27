@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аквапарк AquaFun</title>
+<link rel="stylesheet" href="css.css">
+<link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#">
+      <span class="logo-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M12 3c3.6 4.1 6.5 7.3 6.5 10.3A6.5 6.5 0 0 1 5.5 13.3C5.5 10.3 8.4 7.1 12 3Z"/></svg>
+      </span>
+      AquaFun
+    </a>
+    <nav class="nav">
+      <a href="#slides">Горки</a>
+      <a href="#zones">Зоны</a>
+      <a href="#tickets">Билеты</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#reviews">Отзывы</a>
+    </nav>
+    <a class="btn btn-yellow" href="">Войти в аккаунт</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Аквапарк <span>AquaFun</span></h1>
+      <p>Круглогодичный аквапарк: 12 горок, 5 бассейнов и термальная зона. Вода +30 °C в любой день года.</p>
+      <a class="btn btn-yellow" href="#tickets">Купить билет</a>
+    </div>
+    <div class="hero-card">
+      <div><span class="num">12</span><span>горок и аттракционов</span></div>
+      <div><span class="num">+30 °C</span><span>температура воды</span></div>
+      <div><span class="num">4 000 м²</span><span>площадь акватории</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+
+  <section class="panel" id="slides">
+    <h2>Горки</h2>
+    <p class="sub">Листайте карусель стрелками или точками. Ниже — все горки и их возрастной рейтинг.</p>
+
+   <div class="carousel">
+  <div class="line" id="line">
+    <div class="slide">
+      <img src="img/slide1.jpg" alt="Горка Камикадзе">
+      <div class="slide-text">
+        <span class="age age-16">16+</span>
+        <h3>«Камикадзе»</h3>
+        <p>Почти вертикальный спуск с высоты 18 метров, скорость до 60 км/ч. Самый экстремальный спуск в аквапарке.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="img/slide2.jpg" alt="Горка Вихрь">
+      <div class="slide-text">
+        <span class="age age-12">12+</span>
+        <h3>«Вихрь»</h3>
+        <p>Закрытая винтовая труба длиной 90 метров с подсветкой внутри. Повороты идут один за другим.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="img/slide3.jpg" alt="Спуск Рафт-река">
+      <div class="slide-text">
+        <span class="age age-8">8+</span>
+        <h3>«Рафт-река»</h3>
+        <p>Семейный спуск на большом круге: садятся 2–4 человека и катятся вместе.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="img/slide4.jpg" alt="Детские горки">
+      <div class="slide-text">
+        <span class="age age-3">3+</span>
+        <h3>Детские горки</h3>
+        <p>Три пологих спуска в детском городке. Вода +33 °C, рядом всегда инструктор.</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="ctrl prev" id="prev" type="button">‹</button>
+  <button class="ctrl next" id="next" type="button">›</button>
+
+  <div class="dots">
+    <button class="dot active" type="button"></button>
+    <button class="dot" type="button"></button>
+    <button class="dot" type="button"></button>
+    <button class="dot" type="button"></button>
+  </div>
+</div>
+
+
+    <h3 class="sub-title">Возрастной рейтинг горок</h3>
+    <table class="table">
+      <tr><th>Горка</th><th>Возраст</th><th>Кто может кататься</th></tr>
+      <tr><td><b>«Камикадзе»</b></td><td><span class="age age-16">16+</span></td><td>рост от 140 см, вес до 110 кг</td></tr>
+      <tr><td><b>«Вихрь»</b></td><td><span class="age age-12">12+</span></td><td>рост от 130 см</td></tr>
+      <tr><td><b>«Рафт-река»</b></td><td><span class="age age-8">8+</span></td><td>рост от 120 см, дети с взрослым</td></tr>
+      <tr><td><b>Детские горки</b></td><td><span class="age age-3">3+</span></td><td>дети до 10 лет, с родителем</td></tr>
+    </table>
+  </section>
+
+  <section id="zones">
+    <h2 class="sec-title">Зоны аквапарка</h2>
+    <p class="sec-text">Четыре зоны: от спокойной термы до высоких горок. В каждой карточке оставлено место под фото.</p>
+
+    <div class="zones">
+      <div class="zone">
+        <div class="zphoto"><img src="img/images (1).jpg" alt=""></div>
+        <div class="ztext">
+          <h3>Волновой бассейн</h3>
+          <p>Волны до метра каждые 30 минут. Глубина от 0,4 до 1,8 м.</p>
+        </div>
+      </div>
+      <div class="zone zone-2">
+        <div class="zphoto"><img src="img/slide1.jpg" alt=""></div>
+        <div class="ztext">
+          <h3>Горки</h3>
+          <p>12 спусков: от экстремальной «камикадзе» до мягких слайдов.</p>
+        </div>
+      </div>
+      <div class="zone zone-3">
+        <div class="zphoto"><img src="img/123.jpg" alt=""></div>
+        <div class="ztext">
+          <h3>Термальная зона</h3>
+          <p>Сауна, хаммам и чаши с водой до +38 °C. Только для взрослых.</p>
+        </div>
+      </div>
+      <div class="zone zone-4">
+        <div class="zphoto"><img src="img/slide4.jpg" alt=""></div>
+        <div class="ztext">
+          <h3>Детский городок</h3>
+          <p>Мелкий бассейн +33 °C, мини-горки и брызгалки.</p>
+        </div>
+      </div>
+    </div>
+  <h3 class="sub-title">Фото термальной зоны</h3>
+  <div class="pboxes">
+    <div class="pbox" style="overflow: hidden; position: relative; border: 0;">
+     <b style="position: relative; z-index: 1;"></b>
+    <img src="img/28.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+    </div>
+    <div class="pbox"><b>Хаммам</b><img src="img/8dd07912de73cea7381682128e0f48b0.webp" alt="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;"></div>
+   <div class="pbox"><b>Термальная чаша</b><img src="img/L_height.webp" alt=""></div>
+  </div>
+
+  </section>
+
+  <section class="panel" id="tickets">
+    <h2>Билеты</h2>
+    <p class="sub">Один билет действует 3 часа с момента входа.</p>
+
+    <div class="tickets">
+      <div class="ticket">
+        <div class="kind">Взрослый</div>
+        <div class="price">1 200 ₽ <small>/ 3 часа</small></div>
+        <ul>
+          <li>Все горки и бассейны</li>
+          <li>Термальная зона</li>
+          <li>Шкафчик и фен</li>
+        </ul>
+        <p class="note">1 500 ₽ в выходные</p>
+        <a class="btn" href="#order">Оформить</a>
+      </div>
+
+      <div class="ticket ticket-2">
+        <div class="kind">Детский · 4–13 лет</div>
+        <div class="price">800 ₽ <small>/ 3 часа</small></div>
+        <ul>
+          <li>Детский городок</li>
+          <li>Бассейн +33 °C</li>
+          <li>До 3 лет — бесплатно</li>
+        </ul>
+        <p class="note">Рост до 140 см — с взрослым</p>
+        <a class="btn" href="#order">Оформить</a>
+      </div>
+
+      <div class="ticket ticket-3">
+        <div class="kind">Семейный · 2+2</div>
+        <div class="price">3 200 ₽ <small>/ 3 часа</small></div>
+        <ul>
+          <li>Два шкафчика рядом</li>
+          <li>Комплект полотенец</li>
+          <li>Действует без выходных</li>
+        </ul>
+        <p class="note">Вместо 3 600 ₽</p>
+        <a class="btn" href="#order">Оформить</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="order">
+    <h2>Оформление билета</h2>
+    <p class="sub">Выберите тип билета, дату и время — стоимость посчитается сама.</p>
+
+    <div class="order">
+      <div>
+        <p class="label">Тип билета</p>
+        <div class="types">
+          <label class="type">
+            <input type="radio" name="type" value="adult" checked>
+            <span>Взрослый<small>1 200 ₽ · все горки и термальная зона</small></span>
+          </label>
+          <label class="type">
+            <input type="radio" name="type" value="child">
+            <span>Детский · 4–13 лет<small>800 ₽ · детский городок и бассейн +33 °C</small></span>
+          </label>
+          <label class="type">
+            <input type="radio" name="type" value="family">
+            <span>Семейный · 2+2<small>3 200 ₽ · два шкафчика и полотенца</small></span>
+          </label>
+        </div>
+
+        <div class="fields">
+          <div>
+            <label class="label" for="date">Дата</label>
+            <input type="date" id="date" value="2026-11-21">
+          </div>
+          <div>
+            <label class="label" for="time">Время</label>
+            <select id="time">
+              <option>12:00</option>
+              <option>14:00</option>
+              <option>16:00</option>
+              <option>18:00</option>
+              <option>20:00</option>
+            </select>
+          </div>
+          <div>
+            <label class="label" for="qty">Кол-во</label>
+            <input type="number" id="qty" min="1" max="10" value="2">
+          </div>
+        </div>
+
+        <div class="fields two">
+          <div>
+            <label class="label" for="name">Имя</label>
+            <input type="text" id="name" placeholder="Как вас зовут">
+          </div>
+          <div>
+            <label class="label" for="phone">Телефон</label>
+            <input type="tel" id="phone" placeholder="+7 (___) ___-__-__">
+          </div>
+        </div>
+      </div>
+
+      <div class="summary">
+        <div class="summary-row"><span id="sum-name">Взрослый × 2</span><span id="sum-price">2 400 ₽</span></div>
+        <div class="summary-row"><span>Дата и сеанс</span><span id="sum-date">21.11.2026, 12:00</span></div>
+        <div class="summary-row"><span>Срок действия</span><span>3 часа</span></div>
+        <div class="summary-row discount"><span>Скидка онлайн 10 %</span><span id="sum-sale">−240 ₽</span></div>
+        <div class="total"><span>Итого</span><span id="sum-total">2 160 ₽</span></div>
+        <button class="btn btn-yellow" type="button">Оформить билет</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="contacts">
+    <h2>Контакты</h2>
+    <p class="sub">Как нас найти и когда мы работаем.</p>
+
+    <div class="contacts">
+      <div>
+        <h3>Адрес</h3>
+        <p>Омск, ул. Название, 00</p>
+        <h3>Телефон</h3>
+        <p><a href="tel:+7000000000">+7 (000)00-00-00</a></p>
+        <h3>График работы</h3>
+        <table class="table hours">
+          <tr><td>Пн–Чт</td><td>12:00–21:00</td></tr>
+          <tr><td>Пятница</td><td>12:00–22:00</td></tr>
+          <tr><td>Сб–Вс</td><td>10:00–22:00</td></tr>
+        </table>
+      </div>
+      <div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2286.4505262340635!2d73.4364583777182!3d55.03532154702322!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x43aaff22512db38f%3A0xf9bfdd969ceef6ae!2z0JDQutCy0LDQoNC40L4!5e0!3m2!1sru!2sru!4v1795757514782!5m2!1sru!2sru" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </section>
+
+  <section class="panel" id="add-review">
+    <h2>Оставить отзыв</h2>
+    <p class="sub">Были у нас? Напишите пару слов — отзыв появится в разделе «Отзывы» ниже.</p>
+
+    <form id="revform">
+      <div class="afields">
+        <div>
+          <label class="label" for="rev-name">Имя</label>
+          <input type="text" id="rev-name" required placeholder="Как вас подписать">
+        </div>
+        <div>
+          <label class="label" for="rev-rate">Оценка</label>
+          <select id="rev-rate">
+            <option value="5">5 — отлично</option>
+            <option value="4">4 — хорошо</option>
+            <option value="3">3 — нормально</option>
+            <option value="2">2 — так себе</option>
+            <option value="1">1 — плохо</option>
+          </select>
+        </div>
+      </div>
+
+      <label class="label" for="rev-text">Отзыв</label>
+      <textarea id="rev-text" required placeholder="Что понравилось, что можно улучшить"></textarea>
+
+      <button class="btn btn-yellow" type="submit">Отправить отзыв</button>
+      <p class="ok" id="rev-ok"></p>
+    </form>
+  </section>
+
+  <section class="panel" id="reviews">
+    <h2>Отзывы</h2>
+    <div class="reviews">
+      <div class="review">
+        <div class="who">
+          <b>Анна К.</b>
+          <span class="stars">★★★★★</span>
+          <button class="del" type="button">×</button>
+        </div>
+        <p>Были с детьми 6 и 9 лет. Детский городок тёплый, вода действительно как обещали. Очередей на горки почти не было.</p>
+        <small>12 ноября 2026</small>
+      </div>
+      <div class="review">
+        <div class="who">
+          <b>Дмитрий С.</b>
+          <span class="stars">★★★★★</span>
+          <button class="del" type="button">×</button>
+        </div>
+        <p>«Камикадзе» — жёстко, но затягивает. После спуска пошёл в термальную зону, там отогрелся. Часа три пролетели незаметно.</p>
+        <small>3 ноября 2026</small>
+      </div>
+      <div class="review">
+        <div class="who">
+          <b>Марина и Сергей</b>
+          <span class="stars">★★★★☆</span>
+          <button class="del" type="button">×</button>
+        </div>
+        <p>Брали семейный билет на выходные. Два шкафчика рядом — удобно с ребёнком. В кафе на выходе хотелось бы побольше столиков.</p>
+        <small>28 октября 2026</small>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="logo">AquaFun</div>
+      <p>Аквапарк в Омске</p>
+    </div>
+    <p>+7 (000)00-00-00<br>aquafun@Mail.ru</p>
+    <p class="copy">© 2026 Аквапарк AquaFun</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
